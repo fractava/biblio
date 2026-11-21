@@ -33,6 +33,7 @@ OC.L10N.register(
     "Pick a date and time" : "Изберете датум и време",
     "Select" : "Избери",
     "Checkbox" : "Поле за избирање",
+    "Checked" : "Проверено",
     "Book" : "Книга",
     "Device" : "Уред",
     "Copy" : "Копирај",
