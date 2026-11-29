@@ -16,6 +16,7 @@ OC.L10N.register(
     "Reset" : "Herstellen",
     "Add Option" : "Toevoegen optie",
     "Value" : "Waarde",
+    "No changes" : "Geen wijzigingen",
     "Description" : "Omschrijving",
     "User" : "Gebruiker",
     "Timestamp" : "Tijdstempel",
