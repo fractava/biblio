@@ -10,7 +10,7 @@
 					<Numeric1CircleOutline :size="20" />
 				</template>
 				<template #subtitle>
-					{{ t('biblio', 'Import a phpmyadmin JSON export of a database used with v1 of this app (before the nextcloud rewrite)') }}
+					{{ t('biblio', 'Import a phpmyadmin JSON export of a database used with v1 of this app (before the Nextcloud rewrite)') }}
 				</template>
 			</NcListItem>
 		</ul>
