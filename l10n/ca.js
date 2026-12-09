@@ -60,6 +60,7 @@ OC.L10N.register(
     "Days" : "Dies",
     "Hours" : "Hores",
     "Collections" : "Col·leccions",
+    "Properties" : "Propietats",
     "Members" : "Membres",
     "Lend/Return" : "Préstec/Retorn",
     "History" : "Història",
@@ -91,6 +92,7 @@ OC.L10N.register(
     "Device" : "Dispositiu",
     "Copy" : "Còpia",
     "Customer" : "Client",
+    "Books" : "Llibres",
     "Devices" : "Dispositius",
     "Customers" : "Clients"
 },

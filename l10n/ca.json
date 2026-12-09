@@ -58,6 +58,7 @@
     "Days" : "Dies",
     "Hours" : "Hores",
     "Collections" : "Col·leccions",
+    "Properties" : "Propietats",
     "Members" : "Membres",
     "Lend/Return" : "Préstec/Retorn",
     "History" : "Història",
@@ -89,6 +90,7 @@
     "Device" : "Dispositiu",
     "Copy" : "Còpia",
     "Customer" : "Client",
+    "Books" : "Llibres",
     "Devices" : "Dispositius",
     "Customers" : "Clients"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
