@@ -1,6 +1,7 @@
 OC.L10N.register(
     "biblio",
     {
+    "Count" : "Nombro",
     "Title" : "Titolo",
     "Edit" : "Modifi",
     "Name" : "Nomo",
@@ -8,6 +9,7 @@ OC.L10N.register(
     "Reset" : "Restarigi",
     "Description" : "Priskribo",
     "User" : "Uzanto",
+    "Timestamp" : "Tempostampo",
     "Submit" : "Sendi",
     "Type" : "Tipo",
     "Time" : "Dato",
@@ -19,7 +21,11 @@ OC.L10N.register(
     "Members" : "Membroj",
     "Download" : "Elŝuti",
     "Search" : "Serĉi",
+    "Back" : "Reen",
+    "Long text" : "Longa teksto",
     "Date" : "Date",
+    "Pick a date" : "Elektu daton",
+    "Pick a date and time" : "Elektu daton kaj horon",
     "Select" : "Elekti",
     "Checkbox" : "Markobutono",
     "Device" : "Aparato",

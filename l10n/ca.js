@@ -90,6 +90,7 @@ OC.L10N.register(
     "Item" : "Element",
     "Book" : "Llibre",
     "Device" : "Dispositiu",
+    "Instance" : "Instància",
     "Copy" : "Còpia",
     "Customer" : "Client",
     "Books" : "Llibres",
