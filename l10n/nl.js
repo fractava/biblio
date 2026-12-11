@@ -32,6 +32,7 @@ OC.L10N.register(
     "Years" : "Jaren",
     "Days" : "Dagen",
     "Hours" : "Uren",
+    "Seconds" : "Seconden",
     "Collections" : "Verzamelingen",
     "Members" : "Leden",
     "Lend/Return" : "Lenen/Inleveren",
