@@ -81,7 +81,6 @@
     "Import collection" : "컬렉션 불러오기",
     "Drag to reorder the fields" : "필드를 다시 정렬하려면 드래그하세요.",
     "Import from v1" : "v1으로부터 불러오기",
-    "Import a phpmyadmin JSON export of a database used with v1 of this app (before the nextcloud rewrite)" : "이 앱의 v1과 함께 사용되는 데이터베이스의 phpmyadmin JSON 내보내기 가져오기(nextcloud 재작성 전)",
     "Relative" : "상대적",
     "Absolute" : "절대적",
     "Select Type" : "유형 선택",

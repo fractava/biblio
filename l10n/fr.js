@@ -84,7 +84,6 @@ OC.L10N.register(
     "Import collection" : "Importer une collection",
     "Drag to reorder the fields" : "Glisser pour ré-ordonner les champs",
     "Import from v1" : "Importer depuis v1",
-    "Import a phpmyadmin JSON export of a database used with v1 of this app (before the nextcloud rewrite)" : "Importer un export JSON phpmyadmin d'une base de données utilisée avec la v1 de cette application (avant la réécriture de nextcloud)",
     "Relative" : "Relatif",
     "Absolute" : "Absolu",
     "Select Type" : "Sélectionnez le type",

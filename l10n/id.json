@@ -82,7 +82,6 @@
     "Import collection" : "Impor koleksi",
     "Drag to reorder the fields" : "Seret untuk mengubah urutan bidang",
     "Import from v1" : "Impor dari v1",
-    "Import a phpmyadmin JSON export of a database used with v1 of this app (before the nextcloud rewrite)" : "Impor ekspor JSON phpMyAdmin dari database yang digunakan pada v1 aplikasi ini, sebelum penulisan ulang untuk Nextcloud",
     "Relative" : "Relatif",
     "Absolute" : "Absolut",
     "Select Type" : "Pilih Jenis",

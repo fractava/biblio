@@ -84,7 +84,6 @@ OC.L10N.register(
     "Import collection" : "Importuoti rinkinį",
     "Drag to reorder the fields" : "Vilkite, kad pakeistumėte laukų tvarką",
     "Import from v1" : "Importuoti iš v1",
-    "Import a phpmyadmin JSON export of a database used with v1 of this app (before the nextcloud rewrite)" : "Importuoti „phpMyAdmin“ JSON eksportavimą iš duomenų bazės, naudotą su šios programėlės 1 versija (prieš „Nextcloud“ perrašymą)",
     "Relative" : "Santykinis",
     "Absolute" : "Absoliutus",
     "Select Type" : "Pasirinkite tipą",

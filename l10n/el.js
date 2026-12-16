@@ -84,7 +84,6 @@ OC.L10N.register(
     "Import collection" : "Εισαγωγή συλλογής",
     "Drag to reorder the fields" : "Σύρετε για αναδιάταξη των πεδίων",
     "Import from v1" : "Εισαγωγή από v1",
-    "Import a phpmyadmin JSON export of a database used with v1 of this app (before the nextcloud rewrite)" : "Εισαγωγή μιας εξαγωγής JSON phpmyadmin μιας βάσης δεδομένων που χρησιμοποιήθηκε με την v1 αυτής της εφαρμογής (πριν από την επανεγγραφή nextcloud)",
     "Relative" : "Σχετικό",
     "Absolute" : "Απόλυτο",
     "Select Type" : "Επιλέξτε τύπο",

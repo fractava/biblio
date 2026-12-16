@@ -84,7 +84,6 @@ OC.L10N.register(
     "Import collection" : "Bailiúchán allmhairí",
     "Drag to reorder the fields" : "Tarraing chun na réimsí a athordú",
     "Import from v1" : "Iompórtáil ó v1",
-    "Import a phpmyadmin JSON export of a database used with v1 of this app (before the nextcloud rewrite)" : "Iompórtáil easpórtáil phpmyadmin JSON de bhunachar sonraí a úsáideadh le v1 den aip seo (roimh athscríobh nextcloud)",
     "Relative" : "Coibhneasta",
     "Absolute" : "Absalóideach",
     "Select Type" : "Roghnaigh Cineál",

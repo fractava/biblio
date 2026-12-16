@@ -82,7 +82,6 @@
     "Import collection" : "Sammlung importieren",
     "Drag to reorder the fields" : "Ziehen, um die Felder neu anzuordnen",
     "Import from v1" : "Import von v1",
-    "Import a phpmyadmin JSON export of a database used with v1 of this app (before the nextcloud rewrite)" : "Importieren Sie einen phpmyadmin-JSON-Export einer Datenbank, die mit Version 1 dieser App (vor dem Nextcloud-Rewrite) verwendet wurde.",
     "Relative" : "Relativ",
     "Absolute" : "Absolut",
     "Select Type" : "Typ auswählen",

@@ -84,7 +84,6 @@ OC.L10N.register(
     "Import collection" : "Inportatu kolekzioa",
     "Drag to reorder the fields" : "Arrastatu eremuak berrordenatzeko",
     "Import from v1" : "Inportatu v1-etik",
-    "Import a phpmyadmin JSON export of a database used with v1 of this app (before the nextcloud rewrite)" : "Inportatu aplikazio honen v1 bertsioarekin (Nextcloud-erako berridatzi aurretik) erabilitako datu-base baten phpMyAdmin JSON esportazio bat",
     "Relative" : "Erlatiboa",
     "Absolute" : "Absolutua",
     "Select Type" : "Hautatu mota",

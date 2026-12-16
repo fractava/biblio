@@ -84,7 +84,6 @@ OC.L10N.register(
     "Import collection" : "Derlemeyi içe aktar",
     "Drag to reorder the fields" : "Alan sıralamasını sürükleyerek değiştirebilirsiniz",
     "Import from v1" : "1. sürümden içe aktar",
-    "Import a phpmyadmin JSON export of a database used with v1 of this app (before the nextcloud rewrite)" : "Bu uygulamanın 1. sürümüyle kullanılan bir veri tabanının phpmyadmin ile JSON olarak dışa aktarılmış dosyasını içe aktarın (Nextcloud yeniden yazmasından önce)",
     "Relative" : "Göreceli",
     "Absolute" : "Mutlak",
     "Select Type" : "Türü seçin",

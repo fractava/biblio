@@ -84,7 +84,6 @@ OC.L10N.register(
     "Import collection" : "يىغىپ ساقلاش",
     "Drag to reorder the fields" : "مەيدانلارنى رەتلەش ئۈچۈن سۆرەپ چىقىڭ",
     "Import from v1" : "V1 دىن ئەكىرىش",
-    "Import a phpmyadmin JSON export of a database used with v1 of this app (before the nextcloud rewrite)" : "Phpmyadmin JSON بۇ دېتالنىڭ v1 بىلەن ئىشلىتىلگەن سانداننى ئېكسپورت قىلىڭ (كېيىنكى بۇلۇت قايتا يېزىشتىن بۇرۇن)",
     "Relative" : "نىسپىي",
     "Absolute" : "مۇتلەق",
     "Select Type" : "تىپنى تاللاڭ",
