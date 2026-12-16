@@ -79,7 +79,8 @@ export const useBiblioStore = defineStore("biblio", {
 					this.selectedCollectionLoanUntilPresets = presets;
 				})
 				.catch(() => {
-					showError(t("biblio", "Could not fetch loan until presets"));
+					// TRANSLATORS "Loan until" is the date until which an item is lent to a customer. The presets are predefined end dates or loan periods to choose from
+					showError(t("biblio", "Could not fetch \"Loan until\" presets"));
 				});
 		},
 	},
