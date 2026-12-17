@@ -82,6 +82,7 @@
     "Import collection" : "Inportatu kolekzioa",
     "Drag to reorder the fields" : "Arrastatu eremuak berrordenatzeko",
     "Import from v1" : "Inportatu v1-etik",
+    "Import a phpmyadmin JSON export of a database used with v1 of this app (before the Nextcloud rewrite)" : "Inportatu aplikazio honen 1. bertsioarekin (Nextcloud-erako berridatzi aurretik) erabilitako datu-base baten phpMyAdmin JSON esportazioa",
     "Relative" : "Erlatiboa",
     "Absolute" : "Absolutua",
     "Select Type" : "Hautatu mota",
