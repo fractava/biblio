@@ -82,7 +82,6 @@
     "Import collection" : "Import collection",
     "Drag to reorder the fields" : "Drag to reorder the fields",
     "Import from v1" : "Import from v1",
-    "Import a phpmyadmin JSON export of a database used with v1 of this app (before the Nextcloud rewrite)" : "Import a phpmyadmin JSON export of a database used with v1 of this app (before the Nextcloud rewrite)",
     "Relative" : "Relative",
     "Absolute" : "Absolute",
     "Select Type" : "Select Type",

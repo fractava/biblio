@@ -84,7 +84,6 @@ OC.L10N.register(
     "Import collection" : "導入收藏",
     "Drag to reorder the fields" : "拖曳以重新排序字段",
     "Import from v1" : "從 v1 導入",
-    "Import a phpmyadmin JSON export of a database used with v1 of this app (before the Nextcloud rewrite)" : "匯入與此應用程式的 v1 一起使用的資料庫的 phpmyadmin JSON 匯出（在 Nextcloud 重寫之前）",
     "Relative" : "相對",
     "Absolute" : "絶對",
     "Select Type" : "選擇類型",

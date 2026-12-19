@@ -84,7 +84,6 @@ OC.L10N.register(
     "Import collection" : "Impordi kogu",
     "Drag to reorder the fields" : "Järjekorra muutmiseks lohista välju",
     "Import from v1" : "Impordi varasemast versioonist (v1)",
-    "Import a phpmyadmin JSON export of a database used with v1 of this app (before the Nextcloud rewrite)" : "Impordi phpmyadminist eksporditud JSON-fail - selline, milles on antud rakenduse andmebaasi 1. versioon (enne ümberkirjutamist Nextcloudi jaoks)",
     "Relative" : "Suhteline",
     "Absolute" : "Absoluutne",
     "Select Type" : "Vali tüüp",
