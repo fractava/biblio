@@ -82,6 +82,7 @@
     "Import collection" : "Импортировать коллекцию",
     "Drag to reorder the fields" : "Перетащите, чтобы изменить порядок полей",
     "Import from v1" : "Импорт из v1",
+    "Import a phpMyAdmin JSON export of a database used with v1 of this app (before the Nextcloud rewrite)" : "Импорт базы данных версии 1 этого приложения (до переделки под Nextcloud) из JSON-экспорта phpMyAdmin",
     "Relative" : "Относительный",
     "Absolute" : "Абсолютный",
     "Select Type" : "Выбор типа",

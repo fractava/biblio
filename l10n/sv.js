@@ -84,6 +84,7 @@ OC.L10N.register(
     "Import collection" : "Importera samling",
     "Drag to reorder the fields" : "Dra för att ändra fältens ordning",
     "Import from v1" : "Importera från v1",
+    "Import a phpMyAdmin JSON export of a database used with v1 of this app (before the Nextcloud rewrite)" : "Importera en JSON-export från phpMyAdmin av en databas som användes med version 1 av appen (före omskrivningen för Nextcloud)",
     "Relative" : "Relativ",
     "Absolute" : "Absolut",
     "Select Type" : "Välj typ",

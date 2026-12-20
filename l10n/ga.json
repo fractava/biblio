@@ -82,6 +82,7 @@
     "Import collection" : "Bailiúchán allmhairí",
     "Drag to reorder the fields" : "Tarraing chun na réimsí a athordú",
     "Import from v1" : "Iompórtáil ó v1",
+    "Import a phpMyAdmin JSON export of a database used with v1 of this app (before the Nextcloud rewrite)" : "Iompórtáil easpórtáil JSON ó phpMyAdmin de bhunachar sonraí a úsáideadh le v1 den aip seo (roimh an athscríobh do Nextcloud)",
     "Relative" : "Coibhneasta",
     "Absolute" : "Absalóideach",
     "Select Type" : "Roghnaigh Cineál",
