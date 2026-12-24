@@ -3,6 +3,7 @@ OC.L10N.register(
     {
     "Biblio" : "Biblio",
     "A library management system" : "Un sistema de gestión de bibliotecas",
+    "Count" : "Cantidad",
     "Title" : "Título",
     "Edit" : "Editar",
     "Add a field" : "Agregar un campo",

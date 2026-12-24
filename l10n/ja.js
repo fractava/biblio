@@ -2,6 +2,7 @@ OC.L10N.register(
     "biblio",
     {
     "Barcode" : "バーコード",
+    "Count" : "件数",
     "Title" : "タイトル",
     "Edit" : "編集",
     "Name" : "名前",

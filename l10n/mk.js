@@ -10,6 +10,7 @@ OC.L10N.register(
     "Value" : "Вредност",
     "Description" : "Опис",
     "User" : "Корисник",
+    "Timestamp" : "Временски печат",
     "Submit" : "Испрати",
     "Type" : "Вид",
     "Time" : "Време",

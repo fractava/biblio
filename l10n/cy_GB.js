@@ -1,12 +1,15 @@
 OC.L10N.register(
     "biblio",
     {
+    "Count" : "Nifer",
     "Title" : "Teitl",
     "Edit" : "Golygu",
     "Name" : "Enw",
     "Error" : "Gwall",
     "Description" : "Disgrifiad",
     "User" : "Defnyddwyr",
+    "Timestamp" : "Stamp amser",
+    "Submit" : "Cyflwyno",
     "Type" : "Math",
     "Time" : "Amser",
     "Actions" : "Gweithredoedd",
@@ -15,9 +18,12 @@ OC.L10N.register(
     "Absolute" : "Absoliwt",
     "Download" : "Llwytho i lawr",
     "Search" : "Chwilio",
+    "Back" : "Nôl",
     "List" : "Rhestr",
+    "Long text" : "Testun hir",
     "Date" : "Date",
     "Pick a date" : "Dewiswch ddyddiad",
+    "Pick a date and time" : "Dewiswch ddyddiad ac amser",
     "Checkbox" : "Blwch ticio"
 },
 "nplurals=4; plural=(n==1) ? 0 : (n==2) ? 1 : (n != 8 && n != 11) ? 2 : 3;");

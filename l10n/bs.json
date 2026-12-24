@@ -8,14 +8,22 @@
     "Value" : "Vrijednost",
     "Description" : "Opis",
     "User" : "User",
+    "Timestamp" : "Vremenska oznaka",
+    "Submit" : "Pošalji",
+    "Time" : "Vrijeme",
     "Actions" : "Radnje",
     "Delete" : "Obriši",
     "Hours" : "Sati",
     "Members" : "Članovi",
     "Download" : "Preuzmi",
     "Search" : "Search",
+    "Back" : "Nazad",
+    "Long text" : "Dugi tekst",
     "Date" : "Date",
+    "Pick a date" : "Odaberite datum",
+    "Pick a date and time" : "Odaberite datum i vrijeme",
     "Select" : "Izaberi",
+    "Checkbox" : "Polje za potvrdu",
     "Copy" : "Kopiraj"
 },"pluralForm" :"nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
 }
