@@ -83,6 +83,7 @@ OC.L10N.register(
     "Enter a long text" : "Introduïu un text llarg",
     "Date" : "Data",
     "Pick a date" : "Escollir una data",
+    "Before" : "Abans",
     "After" : "Després",
     "Date and time" : "Data i hora",
     "Pick a date and time" : "Trieu una data i una hora",
