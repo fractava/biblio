@@ -1,4 +1,5 @@
 { "translations": {
+    "Count" : "Bilangan",
     "Title" : "Judul",
     "Edit" : "Sunting",
     "Name" : "Nama",
@@ -6,15 +7,21 @@
     "Value" : "Nilai",
     "Description" : "Keterangan",
     "User" : "User",
+    "Timestamp" : "Cap masa",
     "Submit" : "Hantar",
     "Type" : "Jenis",
+    "Time" : "Masa",
     "Actions" : "Tindakan",
     "Delete" : "Padam",
     "Download" : "Muat turun",
     "Search" : "Search",
     "Back" : "Kembali",
     "Sorting" : "Pengisihan",
+    "Long text" : "Teks panjang",
     "Date" : "Date",
+    "Pick a date" : "Pilih tarikh",
+    "Pick a date and time" : "Pilih tarikh dan masa",
+    "Checkbox" : "Kotak semak",
     "Device" : "Peranti",
     "Copy" : "Salin"
 },"pluralForm" :"nplurals=1; plural=0;"

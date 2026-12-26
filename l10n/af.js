@@ -1,11 +1,14 @@
 OC.L10N.register(
     "biblio",
     {
+    "Count" : "Aantal",
     "Title" : "Titel",
+    "Name" : "Naam",
     "Reset" : "Herstel",
     "Value" : "Waarde",
     "Description" : "Beskrywing",
     "User" : "Gebruiker",
+    "Timestamp" : "Tydstempel",
     "Submit" : "Dien in",
     "Time" : "Tyd",
     "Actions" : "Aksies",
@@ -14,8 +17,13 @@ OC.L10N.register(
     "Absolute" : "Absoluut",
     "Download" : "Laai af",
     "Search" : "Soek",
+    "Back" : "Terug",
     "List" : "Lys",
+    "Long text" : "Lang teks",
     "Date" : "Datum",
+    "Pick a date" : "Kies 'n datum",
+    "Pick a date and time" : "Kies 'n datum en tyd",
+    "Checkbox" : "Merkblokkie",
     "Device" : "Toestel",
     "Devices" : "Toestelle"
 },

@@ -1,6 +1,7 @@
 OC.L10N.register(
     "biblio",
     {
+    "Count" : "จำนวน",
     "Title" : "ชื่อเรื่อง",
     "Edit" : "แก้ไข",
     "Name" : "ชื่อ",
@@ -19,6 +20,8 @@ OC.L10N.register(
     "Collections" : "คอลเลคชั่น",
     "Download" : "ดาวน์โหลด",
     "Search" : "ค้นหา",
+    "Back" : "ย้อนกลับ",
+    "Long text" : "ข้อความยาว",
     "Enter a long text" : "ใส่ข้อความยาว",
     "Date" : "วันที่",
     "Pick a date" : "เลือกวันที่",

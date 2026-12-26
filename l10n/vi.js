@@ -1,6 +1,7 @@
 OC.L10N.register(
     "biblio",
     {
+    "Count" : "Số lượng",
     "Title" : "Tiêu đề",
     "Edit" : "Chỉnh sửa",
     "Name" : "Tên",
@@ -9,6 +10,7 @@ OC.L10N.register(
     "Value" : "Giá trị",
     "Description" : "Mô tả",
     "User" : "Người dùng",
+    "Timestamp" : "Dấu thời gian",
     "Submit" : "Gửi đi",
     "Type" : "Loại",
     "Time" : "Thời gian",
@@ -24,9 +26,11 @@ OC.L10N.register(
     "Search" : "Tìm kiếm",
     "Back" : "Trở lại",
     "List" : "Danh sách",
+    "Long text" : "Văn bản dài",
     "Date" : "Date",
     "Pick a date" : "Chọn ngày",
     "Date and time" : "Ngày và giờ",
+    "Pick a date and time" : "Chọn ngày và giờ",
     "Select" : "Chọn",
     "Checkbox" : "Hộp chọn",
     "Device" : "Thiết bị",

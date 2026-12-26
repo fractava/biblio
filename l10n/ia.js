@@ -1,12 +1,16 @@
 OC.L10N.register(
     "biblio",
     {
+    "Count" : "Numero",
     "Title" : "Titulo",
     "Edit" : "Modificar",
+    "Name" : "Nomine",
     "Error" : "Error",
     "Reset" : "Re-fixar",
     "Description" : "Description",
     "User" : "User",
+    "Timestamp" : "Data e hora",
+    "Submit" : "Submitte",
     "Type" : "Typo",
     "Time" : "Tempore",
     "Actions" : "Actiones",
@@ -18,8 +22,13 @@ OC.L10N.register(
     "History" : "Historia",
     "Download" : "Discargar",
     "Search" : "Cercar",
+    "Back" : "Retro",
+    "Long text" : "Texto longe",
     "Date" : "Date",
+    "Pick a date" : "Selige un data",
+    "Pick a date and time" : "Selige un data e hora",
     "Select" : "Selectionar",
+    "Checkbox" : "Quadrato de selection",
     "Device" : "Dispositivo"
 },
 "nplurals=2; plural=(n != 1);");

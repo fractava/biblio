@@ -1,6 +1,7 @@
 OC.L10N.register(
     "biblio",
     {
+    "Count" : "כמות",
     "Title" : "תפקיד",
     "Edit" : "עריכה",
     "Name" : "שם",
@@ -9,6 +10,7 @@ OC.L10N.register(
     "Value" : "ערך",
     "Description" : "תיאור",
     "User" : "משתמש",
+    "Timestamp" : "חותמת זמן",
     "Submit" : "שליחה",
     "Type" : "סוג",
     "Time" : "זמן",
