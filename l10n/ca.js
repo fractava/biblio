@@ -21,7 +21,7 @@ OC.L10N.register(
     "Start Number" : "Número inicial",
     "Count" : "Quantitat",
     "Suffix" : "Sufix",
-    "Title" : "Title",
+    "Title" : "Títol",
     "Exit editing mode" : "Surt del mode d'edició",
     "Enter editing mode" : "Entra al mode d'edició",
     "Edit" : "Edita",
