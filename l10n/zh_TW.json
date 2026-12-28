@@ -4,7 +4,7 @@
     "This app can be used to manage a book library, sheet music archive or textbook library" : "此應用程式可用於管理書庫、樂譜檔案或教科書庫",
     "Press submit to create barcode {barcode}" : "按遞交以建立條碼 {barcode}",
     "Press submit to create barcodes {firstBarcodesList} and {lastBarcode}" : "按遞交以建立條碼 {firstBarcodesList} 與 {lastBarcode}",
-    "Press submit to create barcodes {firstBarcode}, {secondBarcode}, ... {lastBarcode}" : "按遞交以建立條碼 {firstBarcodesList}、{secondBarcode}……{lastBarcode}",
+    "Press submit to create barcodes {firstBarcode}, {secondBarcode}, ... {lastBarcode}" : "按遞交以建立條碼 {firstBarcode}、{secondBarcode}……{lastBarcode}",
     "No barcodes in the selected range already exist" : "在選定範圍內沒有任何現有的條碼",
     "Barcode {barcode} already exist and will not be created" : "條碼 {barcode} 已存在，因此不會建立",
     "Barcodes {barcodeList} already exist and will not be created" : "條碼 {barcodeList} 已存在，因此不會建立",
