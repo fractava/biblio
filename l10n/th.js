@@ -268,7 +268,7 @@ OC.L10N.register(
     "There are currently no customers in this collection, that fit the search parameters" : "ขณะนี้ไม่มีผู้ยืมในคอลเลกชันนี้ที่ตรงกับเงื่อนไขการค้นหา",
     "Loaned to student" : "ให้นักเรียนยืมแล้ว",
     "Loaned to employee" : "ให้พนักงานยืมแล้ว",
-    "Loaned to customer" : "ให้ผู้ยืมยืมแล้ว",
+    "Loaned to customer" : "ให้ลูกค้ายืมแล้ว",
     "Book copy \"{barcode}\" loaned to \"{customerName}\" until {untilFormattedDate}" : "ให้ \"{customerName}\" ยืมสำเนาหนังสือ \"{barcode}\" ถึง {untilFormattedDate}",
     "Book instance \"{barcode}\" loaned to \"{customerName}\" until {untilFormattedDate}" : "ให้ \"{customerName}\" ยืมฉบับหนังสือ \"{barcode}\" ถึง {untilFormattedDate}",
     "Device copy \"{barcode}\" loaned to \"{customerName}\" until {untilFormattedDate}" : "ให้ \"{customerName}\" ยืมสำเนาอุปกรณ์ \"{barcode}\" ถึง {untilFormattedDate}",
